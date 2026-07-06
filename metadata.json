@@ -1,0 +1,6 @@
+{
+  "name": "Trading Console",
+  "description": "An operational supervision control console for automated trading systems, allowing live state tracking, risk monitoring, strategy management, and exception recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
